@@ -16,12 +16,14 @@ A clean React app for organizing projects with drag-and-drop, search, and local 
 - CSS
 - dnd-kit
 
+## Future Improvements
+- Tag/labels
+- Backend integration
+- User authentication
+
 ## Getting Started
 ```bash
 npm install
 npm start
 
-## Future Improvements
-- Tag/labels
-- Backend integration
-- User authentication
+
